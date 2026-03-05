@@ -1,4 +1,10 @@
-# Welcome to your organization's demo respository
-This code repository (or "repo") is designed to demonstrate the best GitHub has to offer with the least amount of noise.
+# CALYPSO-kit Repository Overview
 
-The repo includes an `index.html` file (so it can render a web page), two GitHub Actions workflows, and a CSS stylesheet dependency.
+This repository is currently a lightweight project scaffold that includes:
+
+- Python package metadata in `pyproject.toml`
+- Basic local setup command in `Makefile`
+- This project `README.md`
+
+Several fields are intentionally left as placeholders (`***`) and should be
+completed before using this repository for production development.
